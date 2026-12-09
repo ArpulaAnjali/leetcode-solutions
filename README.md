@@ -54,6 +54,7 @@
 | [0041-first-missing-positive](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0740-delete-and-earn](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2932-maximum-strong-pair-xor-i) |
@@ -104,6 +105,7 @@
 | [0056-merge-intervals](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3467-transform-array-by-parity](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
@@ -111,6 +113,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0038-count-and-say](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0038-count-and-say) |
 | [0242-valid-anagram](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Math
 |  |
 | ------- |
@@ -120,6 +123,7 @@
 ## Counting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3467-transform-array-by-parity](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 ## Divide and Conquer
 |  |
@@ -129,4 +133,12 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0056-merge-intervals) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
