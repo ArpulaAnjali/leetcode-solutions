@@ -104,6 +104,7 @@
 | [0189-rotate-array](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0845-longest-mountain-in-array](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Enumeration
 |  |
 | ------- |
@@ -157,6 +158,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Manacher
 |  |
 | ------- |
@@ -165,6 +167,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
