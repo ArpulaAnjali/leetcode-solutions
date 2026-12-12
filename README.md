@@ -128,6 +128,7 @@
 | [0038-count-and-say](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0038-count-and-say) |
 | [0242-valid-anagram](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [2299-strong-password-checker-ii](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2299-strong-password-checker-ii) |
 ## Math
 |  |
 | ------- |
