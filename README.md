@@ -15,6 +15,7 @@
 | [0217-contains-duplicate](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0303-range-sum-query-immutable](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0416-partition-equal-subset-sum](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0455-assign-cookies](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0740-delete-and-earn](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0904-fruit-into-baskets](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
@@ -105,6 +106,7 @@
 | [0042-trapping-rain-water](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0142-linked-list-cycle-ii](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0455-assign-cookies](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0845-longest-mountain-in-array](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -120,6 +122,7 @@
 | [0217-contains-duplicate](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [3467-transform-array-by-parity](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
@@ -149,6 +152,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0455-assign-cookies](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -189,4 +193,8 @@
 |  |
 | ------- |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/ArpulaAnjali/leetcode-solutions/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
